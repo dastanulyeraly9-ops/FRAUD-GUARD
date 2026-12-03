@@ -1,0 +1,18 @@
+# Machine Learning
+numpy
+pandas
+scikit-learn
+xgboost
+imbalanced-learn
+shap
+joblib
+
+# Visualization
+matplotlib
+seaborn
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
