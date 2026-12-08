@@ -4,7 +4,10 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Sidebar from "../components/Sidebar";
 
-const API = "http://127.0.0.1:8000";
+const API =
+  process.env.NEXT_PUBLIC_API_URL ||
+  "https://fraud-guard-api-3hqd.onrender.com";
+
 const PAGE_SIZE = 20;
 
 type Transaction = {
