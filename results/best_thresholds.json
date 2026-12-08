@@ -1,0 +1,26 @@
+{
+    "Logistic Regression": {
+        "threshold": 0.9997207764039104,
+        "f1_threshold": 0.9999999210373394,
+        "f2_threshold": 0.9997207764039104,
+        "optimization": "F2-score"
+    },
+    "Random Forest": {
+        "threshold": 0.3131331165695179,
+        "f1_threshold": 0.41925114434142763,
+        "f2_threshold": 0.3131331165695179,
+        "optimization": "F2-score"
+    },
+    "XGBoost": {
+        "threshold": 0.75048393,
+        "f1_threshold": 0.9867683,
+        "f2_threshold": 0.75048393,
+        "optimization": "F2-score"
+    },
+    "CatBoost": {
+        "threshold": 0.9344825393321655,
+        "f1_threshold": 0.9890082745210498,
+        "f2_threshold": 0.9344825393321655,
+        "optimization": "F2-score"
+    }
+}

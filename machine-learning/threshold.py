@@ -28,6 +28,8 @@ best_threshold = float(thresholds[best_index])
 
 predictions = (probabilities >= best_threshold).astype(int)
 
+print("\nXGBOOST THRESHOLD RESULTS")
+print("-------------------------")
 print("BEST THRESHOLD:", round(best_threshold, 4))
 print("PRECISION:", round(precision_score(y, predictions), 4))
 print("RECALL:", round(recall_score(y, predictions), 4))
