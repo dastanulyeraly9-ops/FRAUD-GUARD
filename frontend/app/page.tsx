@@ -264,7 +264,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="mt-7 grid gap-4 md:grid-cols-2">
+            <div className="mt-7 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
               <div className="flex items-center gap-4 rounded-xl border border-[#e5ebe6] p-5 transition hover:border-[#b9d2c1] hover:bg-[#fbfdfb]">
                 <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#edf4ef] text-[#286447]">
                   <UserIcon />
@@ -286,6 +286,20 @@ export default function Home() {
                 <div>
                   <p className="text-sm font-bold leading-6 text-[#26352b]">
                     Кенхан Расұл Ғалымжанұлы
+                  </p>
+                  <p className="mt-1 text-xs text-[#89958d]">
+                    Студент · Жоба құрастырушы
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-4 rounded-xl border border-[#e5ebe6] p-5 transition hover:border-[#b9d2c1] hover:bg-[#fbfdfb]">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#edf4ef] text-[#286447]">
+                  <UserIcon />
+                </div>
+                <div>
+                  <p className="text-sm font-bold leading-6 text-[#26352b]">
+                    Жалғасов Нұрбек
                   </p>
                   <p className="mt-1 text-xs text-[#89958d]">
                     Студент · Жоба құрастырушы
