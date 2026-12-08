@@ -19,13 +19,13 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",
         "http://localhost:3001",
-        "https://fraud-guard-iota.vercel.app"
+        "https://fraud-guard-iota.vercel.app",
+        "https://fraud-guard-new.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
 )
-
 
 
 # Модельді жүктеу
